@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tribute to the Indian Army</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #e9f5f0; /* Light Green background */
+      color: #1f2a44;
+    }
+
+    header {
+      background: #2f5d50; /* Dark Army Green */
+      color: #ffffff;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 38px;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 18px;
+      opacity: 0.95;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 25px;
+      background: #ffffff; /* White cards */
+      border-radius: 14px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .hero {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .hero img {
+      width: 260px;
+      max-width: 100%;
+      border-radius: 12px;
+      border: 4px solid #2f5d50; /* Dark Army Green border */
+      object-fit: cover;
+    }
+
+    .content h2 {
+      color: #2f5d50; /* Dark Army Green */
+      margin-top: 0;
+    }
+
+    .content p {
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    .cards {
+      margin-top: 35px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .card {
+      background: #ffffff; /* White cards */
+      padding: 18px;
+      border-radius: 12px;
+      border-left: 5px solid #2f5d50; /* Dark Army Green accent */
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+    }
+
+    .quote {
+      margin-top: 30px;
+      padding: 20px;
+      background: #f0f6f3; /* very light green */
+      border-left: 6px solid #2f5d50;
+      border-radius: 8px;
+      font-style: italic;
+    }
+
+    footer {
+      text-align: center;
+      padding: 22px;
+      background: #2f5d50; /* Dark Army Green */
+      color: #ffffff;
+      margin-top: 50px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Tribute to the Indian Army</h1>
+    <p>Saluting the Courage, Sacrifice, and Service of Our Brave Soldiers</p>
+  </header>
+
+  <div class="container">
+    <div class="hero">
+      <img 
+        src="indian_army.webp" 
+        alt="Indian Army Soldiers"
+      />
+
+      <div class="content">
+        <h2>About the Indian Army</h2>
+        <p>
+          The Indian Army is the land-based branch and the largest component of the Indian Armed Forces.
+          It plays a vital role in protecting the nation’s sovereignty, unity, and integrity.
+        </p>
+        <p>
+          Indian Army soldiers are known for their discipline, bravery, and dedication. They serve the country
+          in extreme conditions — from high mountains to deserts — and are always ready to safeguard the nation.
+        </p>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <h3>🛡️ Courage</h3>
+        <p>Brave soldiers stand fearless in the face of danger to protect our country.</p>
+      </div>
+      <div class="card">
+        <h3>🤝 Discipline</h3>
+        <p>The Indian Army is built on strong values, unity, and discipline.</p>
+      </div>
+      <div class="card">
+        <h3>🏔️ Service</h3>
+        <p>Serving in harsh terrains and extreme climates with unmatched dedication.</p>
+      </div>
+      <div class="card">
+        <h3>🇮🇳 Patriotism</h3>
+        <p>Every soldier serves the nation with pride and love for the motherland.</p>
+      </div>
+    </div>
+
+    <div class="quote">
+      “Service Before Self” — Motto of the Indian Army
+    </div>
+  </div>
+
+  <footer>
+    <p>Made with Respect | Tribute Page Project</p>
+  </footer>
+
+</body>
+</html>
